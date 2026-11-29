@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123b35">
+<meta name="description" content="Book trusted home services with Diphu Home Service.">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/dhs-192.png">
+<title>Diphu Home Service | DHS</title>
+<style>
+:root{--green:#123b35;--green2:#1c5a4e;--mint:#eaf4ef;--gold:#f3b942;--ink:#172522;--muted:#64736e;--line:#e1e9e5;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:#f5f8f6;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+header{background:var(--green);color:#fff;padding:18px 20px 28px}
+.top{max-width:980px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:11px}.logo{width:48px;height:48px;border:2px solid #fff;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:17px;color:var(--gold)}
+.brand-name{font-size:18px;font-weight:800;letter-spacing:.3px}.brand-sub{font-size:11px;color:#d2e4dd;margin-top:3px}
+.pill{font-size:12px;border:1px solid #8eb2a5;border-radius:30px;padding:7px 11px;color:#e4f1eb}
+.hero{max-width:980px;margin:28px auto 0}.eyebrow{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+h1{font-size:clamp(29px,5vw,44px);line-height:1.08;margin:10px 0}.hero p{color:#d6e5df;max-width:560px;line-height:1.55;margin:0 0 20px}
+.btn{display:inline-block;border:0;border-radius:10px;padding:13px 18px;font-weight:700;text-decoration:none;cursor:pointer;font-size:14px}
+.btn-gold{background:var(--gold);color:#26342e}.btn-light{background:#fff;color:var(--green)}
+main{max-width:980px;margin:-2px auto 40px;padding:0 18px}
+section{margin:26px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:13px}
+h2{font-size:21px;margin:0}.hint{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px;box-shadow:0 4px 16px #173b2e08}
+.icon{font-size:27px;margin-bottom:10px}.card h3{margin:0 0 7px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.45}
+.available{display:inline-block;margin-top:12px;background:var(--mint);color:var(--green2);padding:5px 9px;border-radius:20px;font-size:11px;font-weight:700}
+.soon{background:#f1f2f2;color:#6e7773}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 4px 16px #173b2e08}
+form{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+label{display:block;font-size:12px;font-weight:700;margin-bottom:6px;color:#33443e}
+input,select,textarea{width:100%;border:1px solid #d8e2dd;border-radius:9px;padding:12px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+textarea{min-height:88px;resize:vertical}.full{grid-column:1/-1}.radio-row{display:flex;gap:18px;flex-wrap:wrap;padding:8px 0}
+.radio-row label{font-weight:400;font-size:14px;display:flex;align-items:center;gap:7px;margin:0}.radio-row input{width:auto}
+.note{font-size:12px;line-height:1.5;color:var(--muted);margin:10px 0 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.contact-box{background:var(--mint);border-radius:13px;padding:16px}.contact-box strong{display:block;margin-bottom:6px}.contact-box a{color:var(--green2);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+footer{background:var(--green);color:#d7e7e0;text-align:center;padding:22px 16px;font-size:12px;line-height:1.7}
+.toast{display:none;margin-top:12px;padding:12px;background:var(--mint);border-radius:9px;color:var(--green);font-size:13px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}form{grid-template-columns:1fr}.full{grid-column:auto}.pill{display:none}.hero{margin-top:22px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="brand"><div class="logo">DHS</div><div><div class="brand-name">DIPHU HOME SERVICE</div><div class="brand-sub">One Call, Multiple Home Solutions.</div></div></div>
+    <div class="pill">Local home-service booking</div>
+  </div>
+  <div class="hero">
+    <div class="eyebrow">Home services, made easier</div>
+    <h1>Reliable help for your home.</h1>
+    <p>Tell us what you need. DHS will contact you to confirm the service, price and appointment before assigning a service partner.</p>
+    <a class="btn btn-gold" href="#booking">Book a Service</a>
+  </div>
+</header>
+<main>
+  <section>
+    <div class="section-head"><h2>Our Services</h2><span class="hint">Choose a service to get started</span></div>
+    <div class="grid">
+      <div class="card"><div class="icon">⚡</div><h3>Electrical Services</h3><p>Fan and light installation, switch repair, wiring checks and other electrical work.</p><span class="available">Available now</span></div>
+      <div class="card"><div class="icon">🚰</div><h3>Plumbing Services</h3><p>Tap, pipe and water-leak repairs, and other plumbing work.</p><span class="available soon">Coming soon</span></div>
+      <div class="card"><div class="icon">🛠️</div><h3>Home Maintenance</h3><p>General household repair and maintenance services.</p><span class="available soon">Coming soon</span></div>
+    </div>
+  </section>
+  <section id="booking">
+    <div class="section-head"><h2>Book a Service</h2><span class="hint">No account required</span></div>
+    <div class="panel">
+      <form id="bookingForm">
+        <div><label for="name">Your name *</label><input id="name" required placeholder="Enter your name"></div>
+        <div><label for="phone">Mobile number *</label><input id="phone" required type="tel" inputmode="tel" placeholder="Your contact number"></div>
+        <div><label for="location">Your area / location *</label><input id="location" required placeholder="Area, landmark, Diphu"></div>
+        <div><label for="service">Service required *</label><select id="service" required><option value="">Select a service</option><option>Electrical Services</option><option disabled>Plumbing Services (Coming Soon)</option><option disabled>Home Maintenance (Coming Soon)</option></select></div>
+        <div class="full"><label for="problem">Briefly describe the problem *</label><textarea id="problem" required placeholder="Example: Ceiling fan is not working"></textarea></div>
+        <div><label for="date">Preferred date</label><input id="date" type="date"></div>
+        <div><label for="time">Preferred time</label><select id="time"><option value="">Select a time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+        <div class="full"><label>Preferred payment method</label><div class="radio-row"><label><input type="radio" name="payment" value="Cash" checked> Cash</label><label><input type="radio" name="payment" value="UPI"> UPI</label></div><p class="note">Payment is made after the service is completed. DHS will confirm the final price and payment details with you. UPI QR/details will be shared during confirmation.</p></div>
+        <div class="full"><button class="btn btn-gold" type="submit">Send Booking Request on WhatsApp</button><p class="note">Your WhatsApp app will open with your booking details. Please press Send there to submit your request.</p><div id="toast" class="toast" role="status">Opening WhatsApp with your booking details…</div></div>
+      </form>
+    </div>
+  </section>
+  <section>
+    <div class="section-head"><h2>Contact DHS</h2><span class="hint">We’re here to help</span></div>
+    <div class="contact-grid">
+      <div class="contact-box"><strong>Call or WhatsApp</strong><a href="tel:+918074317071">8074317071</a><br><a href="https://wa.me/918074317071">Chat with DHS on WhatsApp</a></div>
+      <div class="contact-box"><strong>Email</strong><a href="mailto:engleng.g11@gmail.com">engleng.g11@gmail.com</a><p class="note">For bookings and service enquiries.</p></div>
+    </div>
+  </section>
+  <section><div class="panel"><h2>How it works</h2><p class="note">1. Send your booking request. &nbsp; 2. DHS contacts you to confirm availability and price. &nbsp; 3. A service partner visits at the agreed time. &nbsp; 4. Pay by cash or UPI after the work is completed.</p></div></section>
+</main>
+<footer><strong>DIPHU HOME SERVICE (DHS)</strong><br>One Call, Multiple Home Solutions.<br>Service availability and charges are confirmed before work begins.</footer>
+<script>
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const payment=document.querySelector('input[name="payment"]:checked').value;
+ const lines=[
+  'DHS SERVICE BOOKING REQUEST',
+  'Name: '+v('name'),
+  'Mobile: '+v('phone'),
+  'Location: '+v('location'),
+  'Service: '+v('service'),
+  'Problem: '+v('problem'),
+  'Preferred date: '+(v('date')||'Not specified'),
+  'Preferred time: '+(v('time')||'Not specified'),
+  'Payment preference: '+payment
+ ];
+ document.getElementById('toast').style.display='block';
+ window.open('https://wa.me/918074317071?text='+encodeURIComponent(lines.join('\n')),'_blank');
+});
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(console.error));
+}
+</script>
+</body>
+</html>
